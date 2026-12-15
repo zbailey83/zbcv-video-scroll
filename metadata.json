@@ -1,0 +1,6 @@
+{
+  "name": "Zach Bailey — ZachBCV",
+  "description": "An interactive 3D video-ribbon portfolio and public index for Zach Bailey — digital media, AI systems, and search visibility from Littleton, Colorado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
